@@ -35,12 +35,10 @@ nav a{display:block;padding:6px 12px;border-radius:6px;font-size:.85rem;color:va
 nav a:hover,nav a.on{background:#efe9e0;color:var(--ink)}
 
 /* hero */
-.hero{height:380px;background:
-  linear-gradient(180deg,#9db7d8 0%,#c9d8ea 55%,#efe6da 100%);
+.hero{height:clamp(380px,42vw,620px);background:#c9d8ea url("hero.jpg") 46% 8%/cover no-repeat;
   position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;
   background:linear-gradient(180deg,transparent,rgba(120,140,110,.35))}
-.hero-note{position:absolute;top:14px;right:16px;font-size:.72rem;background:var(--ph);padding:3px 8px;border-radius:4px;color:#5a4a00}
 .intro{position:relative;margin:-90px auto 0;max-width:740px;background:var(--card);border:1px solid var(--line);
   border-radius:10px;padding:32px 28px;text-align:center;box-shadow:0 8px 28px rgba(40,30,20,.08);z-index:2}
 .intro h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:10px 0 22px}
@@ -91,7 +89,7 @@ footer p+p{margin-top:8px}
 section{scroll-margin-top:80px}
 
 @media(max-width:860px){.ql{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}
-@media(max-width:600px){.ql[style]{grid-template-columns:1fr !important}.grid2{grid-template-columns:1fr}.fact{padding:8px 0;width:100%}.fact+.fact{border-left:0;border-top:1px solid var(--line)}.hero{height:260px}}
+@media(max-width:600px){.ql[style]{grid-template-columns:1fr !important}.grid2{grid-template-columns:1fr}.fact{padding:8px 0;width:100%}.fact+.fact{border-left:0;border-top:1px solid var(--line)}.hero{height:340px}}
 </style>
 </head>
 <body>
@@ -111,7 +109,7 @@ section{scroll-margin-top:80px}
   </div>
 </header>
 
-<div class="hero" id="top" role="img" aria-label="Sky over the Park Ave Ward meetinghouse"><span class="hero-note">Swap in a ward photo</span></div>
+<div class="hero" id="top" role="img" aria-label="The Logan Utah Temple above the trees, with mountains behind"></div>
 
 <main class="wrap">
   <div class="intro">
